@@ -1,0 +1,29 @@
+with: std-ipa-features std-assimilations
+# random-rate: 20
+
+letters: a i u e o m n ŋ p t k b d g f s ʃ ç x β z ʒ ɣ w r l j h ʔ
+
+C = t k p n m w j s ʔ h
+K = n h ʔ
+V = a i e u o
+
+$L = CV
+$H = CVK
+
+words: $L$H$L& $L$L$L& $H$L$L& $H$L& $L$L& $L$H& $H$L$H& $H$H& $H& $L&
+# reject: (..+)\1+
+
+filter: si > ʃi; hj > çç; hw > ff
+filter: ap > aβ; ip > iβ; up > uβ; ep > eβ; op > oβ
+filter: at > ar; it > ir; ut > ur; et > er; ot > or
+filter: ak > ax; ik > ix; uk > ux; ek > ex; ok > ox
+filter: ʔt > tt; ʔp > pp; ʔk > kk
+filter: nʔ > n; mp > mb
+filter: h& > ː&; ʔ& > &; hʔ > ʔ
+filter: hs > ss; hʃ > ʃʃ; hk > sk
+filter: h > x
+filter: xi > çi
+filter: aji > ai; awu > au;
+filter: aː& > a&; iː& > ai&; au& > u&; eː& > ee&; oː& > oo&
+filter: aː > aa; iː > ii; uː > uu; eː > ee; oː > oo
+filter: & > !
